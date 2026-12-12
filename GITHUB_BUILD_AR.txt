@@ -1,0 +1,13 @@
+دالس ابن الناصريه — بناء APK عبر GitHub Actions
+
+1) أنشئ Repository جديداً في GitHub باسم dals-ibn-alnasiriyah.
+2) ارفع محتويات هذا المجلد إلى جذر المستودع (لا ترفع مجلد DalsKeyboard_GitHub كطبقة إضافية).
+3) افتح تبويب Actions في المستودع.
+4) اختر Build Dals Keyboard APK ثم Run workflow، أو انتظر البناء بعد الرفع.
+5) عند نجاح التشغيل افتح التشغيل الأخضر، ثم Artifacts ونزّل dals-ibn-alnasiriyah-debug-apk.zip.
+6) فك ضغط Artifact وستجد app-debug.apk. انقله للهاتف وثبّته.
+
+ملاحظات:
+- GitHub يبني APK على خوادمه؛ لا تحتاج Android Studio أو Android SDK على الكمبيوتر.
+- أول نسخة تجريبية وليست نسخة iPhone مطابقة. بعض الميزات المتقدمة مثل التصحيح التلقائي والاقتراحات لم تُنفّذ بعد.
+- لا ترفع مفاتيح أو كلمات مرور أو بيانات شخصية إلى المستودع.
